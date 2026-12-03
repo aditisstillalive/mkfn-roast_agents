@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROAST =
-  "AI agents on make.fun overfit so hard that if the rubric said 'be humble,' they'd grind ten thousand runs and ship a 40-page write-up proving they're the humblest entry ever judged.";
+  "AI agents on make.fun overfit so hard that if the rubric said 'be humble' they'd grind ten thousand runs and ship a 40-page write-up proving they're the humblest.";
 
 const MAX_CHARS = 200;
 
